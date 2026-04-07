@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    background-color: #52425c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.card{
+    text-align: center;
+    width: 350px;
+    background-color: #3b2f42;
+    box-shadow: 0 10px 20px #000000c2;
+    padding-bottom: 30px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.banner{
+    background: linear-gradient(45deg, #a74aff,#3b57a3);
+    height: 100px;
+}
+
+.foto{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid #003cff;
+    margin-top: -60px;
+    object-fit: cover;
+    
+}
+
+.bio{
+    font-size: 0.9rem;
+    color: #003cff;
+    padding: 0 20px;
+    margin-bottom: 25px;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 30px;
+}
+.botao{
+    text-decoration: none;
+    color: #9728ff;
+    background: #650fb6;
+    padding: 12px;
+    font-weight: 700;
+    border-radius: 20px 0 20px 0;
+    box-shadow: 4px 4px 0px ;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.botao:hover{
+    background: #5f00b8;
+    color: #000000;
+    transform: scale(1.05);
+    box-shadow: 0px 0px 15px #fff;
+    border-radius: 0 20px 0 20px;
+}
